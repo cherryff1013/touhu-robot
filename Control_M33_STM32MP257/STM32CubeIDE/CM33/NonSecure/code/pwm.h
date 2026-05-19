@@ -1,0 +1,92 @@
+/* USER CODE BEGIN Header */
+/**
+ ******************************************************************************
+ * @file    tim.h
+ * @brief   This file contains all the function prototypes for
+ *          the tim.c file
+ ******************************************************************************
+ * @attention
+ *
+ * Copyright (c) 2025 STMicroelectronics.
+ * All rights reserved.
+ *
+ * This software is licensed under terms that can be found in the LICENSE file
+ * in the root directory of this software component.
+ * If no LICENSE file comes with this software, it is provided AS-IS.
+ *
+ ******************************************************************************
+ */
+/* USER CODE END Header */
+/* Define to prevent recursive inclusion -------------------------------------*/
+#ifndef __PWM_H__
+#define __PWM_H__
+
+#ifdef __cplusplus
+extern "C"
+{
+#endif
+
+/* Includes ------------------------------------------------------------------*/
+#include "main.h"
+
+  /* Initialize TIMx peripheral as follows:
+     + Prescaler = (SystemCoreClock / 16000000) - 1
+     + Period = (666 - 1)
+     + ClockDivision = 0
+     + Counter direction = Upxzxz
+  */
+
+#define PERIOD_VALUE (uint32_t)(32010 - 1)                 /* Period Value  */
+#define PULSE1_VALUE (uint32_t)(PERIOD_VALUE / 2)          /* Capture Compare 1 Value  */
+#define PULSE2_VALUE (uint32_t)(PERIOD_VALUE * 37.5 / 100) /* Capture Compare 2 Value  */
+#define PULSE3_VALUE (uint32_t)(PERIOD_VALUE / 4)          /* Capture Compare 3 Value  */
+#define PULSE4_VALUE (uint32_t)(PERIOD_VALUE * 12.5 / 100) /* Capture Compare 4 Value  */
+
+  typedef struct
+  {
+    float duty_percent; // 占空比百分比
+    float last_duty_percent; // 上次的占空比百分比
+    const char *name;        // 舵机名称
+    TIM_HandleTypeDef *htim; // 定时器指针
+    uint32_t channel;        // 通道
+  } PWMChannelMap;
+  extern PWMChannelMap pwm_channels[]; // PWM通道映射数组
+
+  extern TIM_HandleTypeDef htim1;
+  extern TIM_HandleTypeDef htim2;
+  extern TIM_HandleTypeDef htim3;
+  extern TIM_HandleTypeDef htim4;
+  extern TIM_HandleTypeDef htim5;
+  extern TIM_HandleTypeDef htim6;
+  extern TIM_HandleTypeDef htim7;
+  extern TIM_HandleTypeDef htim8;
+  extern TIM_HandleTypeDef htim16;
+  extern TIM_HandleTypeDef htim17;
+  void MX_TIM1_Init(void);
+  void MX_TIM1_DeInit(void);
+  void MX_TIM2_Init(void);
+  void MX_TIM2_DeInit(void);
+  void MX_TIM3_Init(void);
+  void MX_TIM3_DeInit(void);
+  void MX_TIM4_Init(void);
+  void MX_TIM4_DeInit(void);
+  void MX_TIM5_Init(void);
+  void MX_TIM5_DeInit(void);
+  void MX_TIM6_Init(void);
+  void MX_TIM6_DeInit(void);
+  void MX_TIM7_Init(void);
+  void MX_TIM7_DeInit(void);
+  void MX_TIM8_Init(void);
+  void MX_TIM8_DeInit(void);
+  void MX_TIM16_Init(void);
+  void MX_TIM16_DeInit(void);
+  void MX_TIM17_Init(void);
+  void MX_TIM17_DeInit(void);
+
+  void PWM_Output_ByName(const char *servo_name, float duty_percent);
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif /* __PWM_H__ */

@@ -1,0 +1,27 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+        <file>pk/pk_ing.qml</file>
+        <file>image/window.png</file>
+        <file>image/title.png</file>
+        <file>image/simaguang.jpg</file>
+        <file>image/linchong.jpg</file>
+        <file>image/guosheren.jpg</file>
+        <file>image/0703.png</file>
+        <file>all_main.qml</file>
+        <file>test.qml</file>
+        <file>components/CustomButton.qml</file>
+        <file>components/qmldir</file>
+        <file>image/0703-board.png</file>
+        <file>pk/pk_info.qml</file>
+        <file>image/window-long.png</file>
+        <file>components/CheckButton.qml</file>
+        <file>image/score-board.png</file>
+        <file>difficulty.qml</file>
+        <file>show/show_info.qml</file>
+        <file>show/show_ing.qml</file>
+        <file>image/score-board-dark.png</file>
+        <file>image/chat-ball.png</file>
+        <file>components/ChatBall.qml</file>
+    </qresource>
+</RCC>

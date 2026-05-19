@@ -1,0 +1,93 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*.tmp
+*.bak
+*.orig
+
+# Local IDE settings
+.vscode/
+.idea/
+*.user
+*.uvoptx
+*.uvguix.*
+
+# Logs
+*.log
+*.build_log.htm
+
+# Qt build output
+build*/
+Build*/
+debug/
+release/
+Debug/
+Release/
+*.pro.user*
+*.qmake.stash
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+Makefile
+Makefile.*
+
+# STM32CubeIDE / Eclipse generated files
+**/.metadata/
+**/.settings/
+**/Debug/
+**/Release/
+**/target/
+**/build/
+**/build-*/
+**/CA35TDCID_m33_ns_sign/
+**/*.launch
+**/*.su
+**/*.cyclo
+**/*.o
+**/*.d
+**/*.a
+**/*.elf
+**/*.map
+**/*.list
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+
+# Keil / MDK generated files
+**/Listings/
+**/Objects/
+Touhu_Car_STM32G474/MDK-ARM/car_stm32g474/
+**/*.axf
+**/*.crf
+**/*.dep
+**/*.htm
+**/*.iex
+**/*.lnp
+**/*.lst
+**/*.obj
+**/*.sct.bak
+**/*.tra
+**/*.uvgui.*
+
+# Generated firmware artifacts
+**/*.bin
+**/*.hex
+**/*.elf
+**/*.disco
+
+# Unused vendor examples/docs kept out of the repository
+Touhu_Car_STM32G474/Drivers/CMSIS/docs/
+Touhu_Car_STM32G474/Drivers/CMSIS/DSP/
+Touhu_Car_STM32G474/Drivers/CMSIS/NN/
+Touhu_Car_STM32G474/Drivers/CMSIS/DSP/DSP_Lib_TestSuite/
+Touhu_Car_STM32G474/Drivers/CMSIS/DSP/Examples/
+Touhu_Car_STM32G474/Drivers/CMSIS/DSP/PythonWrapper/
+Touhu_Car_STM32G474/Drivers/CMSIS/NN/Examples/
+Touhu_Car_STM32G474/Drivers/CMSIS/NN/NN_Lib_Tests/
+
+# Project backups not used by qml.qrc
+GUI_qt_A35_STM32MP257/backup/

@@ -1,0 +1,4 @@
+module components
+CustomButton 1.0 CustomButton.qml
+CheckButton 1.0 CheckButton.qml
+ChatBall 1.0 ChatBall.qml
